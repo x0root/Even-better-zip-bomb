@@ -8,6 +8,9 @@ https://www.mediafire.com/file/xz1h4qekrulqznl/bomb.zip/file
 ## VirusTotal:
 https://www.virustotal.com/gui/file/59fcbbd9789cfd7089a8dcc5b30d5dd01ba86441cb7f1b395431eb93c54161e3/detection
 
+## Metadefender Cloud:
+https://metadefender.com/results/file/bzI2MTIxMm9KN2k4WmFkTEFlZ0lMMzZRMXY4_mdaas/overview
+
 ## Disclaimer
 
 This repository is for educational and defensive security research purposes only. The author is not responsible for any misuse or damage caused by this code. Do not upload the generated file to production systems, cloud storage, or third-party scanning services without permission.
